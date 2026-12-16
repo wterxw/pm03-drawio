@@ -1,0 +1,15 @@
+~$*
+*.tmp
+*.bak
+*.log
+*.swp
+.~*
+.env*
+*.key
+*.pem
+*.pfx
+credentials*
+secrets*
+__pycache__/
+Thumbs.db
+.DS_Store
